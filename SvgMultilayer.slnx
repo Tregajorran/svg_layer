@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SvgLayering.App/SvgLayering.App.csproj" />
+  <Project Path="SvgLayering.Cli/SvgLayering.Cli.csproj" />
+  <Project Path="SvgLayering.Core/SvgLayering.Core.csproj" />
+</Solution>

@@ -1,0 +1,34 @@
+# Build artifacts
+bin/
+obj/
+out/
+
+# Visual Studio / VS Code workspace state
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider / ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# Test and coverage artifacts
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# Logs and temp
+*.log
+*.tmp
+*.cache
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local generated sample files
+sample*.svg
+*.layered.svg

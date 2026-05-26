@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>SVG Multilayer (Laser Cut)</name>
+  <id>org.svgmultilayer.lasercut</id>
+
+  <param name="extra_layers" type="int" min="0" max="100" gui-text="Extra Layers">3</param>
+  <param name="offset_mm" type="float" min="0.0" max="100.0" precision="3" gui-text="Offset Per Layer (mm)">0.5</param>
+  <param name="direction" type="optiongroup" gui-text="Direction">
+    <option value="outward">Outward</option>
+    <option value="inward">Inward</option>
+  </param>
+  <param name="merge_threshold_mult" type="float" min="0.0" max="10.0" precision="3" gui-text="Merge Threshold Multiplier">0.0</param>
+  <param name="inner_paths" type="optiongroup" gui-text="Inner Paths">
+    <option value="keep">Keep Holes</option>
+    <option value="remove">Remove Inner Paths</option>
+  </param>
+  <param name="auto_safe_keep_holes" type="bool" gui-text="Auto-safe keep holes">true</param>
+  <param name="safe_keep_holes_cap" type="float" min="0.0" max="2.0" precision="3" gui-text="Safe keep holes cap">0.5</param>
+  <param name="notice" type="description" appearance="header">Note: Inkscape mode is currently an approximate transform-based generator and may not match CLI/App geometric offsets in all cases.</param>
+
+  <effect>
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="Laser Tools" />
+    </effects-menu>
+  </effect>
+
+  <script>
+    <command location="inx" interpreter="python">svg_multilayer.py</command>
+  </script>
+</inkscape-extension>
