@@ -58,6 +58,25 @@ SvgLayering.Cli\bin\Debug\net10.0\SvgLayering.Cli.exe input.svg output.svg --ext
 
 If you run the `.exe` without arguments, it now opens an interactive prompt.
 
+## macOS
+
+Install the .NET SDK (the project targets `net10.0`) and run the same `dotnet` commands as above (use `/` path separators):
+
+```bash
+brew install dotnet
+dotnet build SvgMultilayer.slnx
+dotnet run --project SvgLayering.App
+dotnet run --project SvgLayering.Cli -- input.svg output.svg --extra 5 --offset 0.6 --direction outward
+```
+
+Self-contained macOS build (Apple Silicon; use `osx-x64` for Intel):
+
+```bash
+dotnet publish SvgLayering.Cli/SvgLayering.Cli.csproj -c Release -r osx-arm64 --self-contained true -p:PublishSingleFile=true
+```
+
+The Inkscape extension folder on macOS is `~/Library/Application Support/org.inkscape.Inkscape/config/inkscape/extensions/`.
+
 Self-contained Windows build (no .NET runtime required on target machine):
 
 ```powershell
